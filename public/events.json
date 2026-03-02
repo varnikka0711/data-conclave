@@ -1,0 +1,65 @@
+[
+    {
+        "id": 1,
+        "day": "DAY 1",
+        "date": "March 11, 2026",
+        "dateLabel": "11 MAR",
+        "title": "Workshop",
+        "theme": "Foundations of Data Science & Applied Analytics",
+        "time": "10:00 AM – 4:00 PM",
+        "duration": "6 hours",
+        "mode": "Offline (On-campus)",
+        "speaker": "Mr. Arjun Rao – Data Scientist, Industry Professional",
+        "short": "Hands-on Data Science Workshop",
+        "description": "This workshop focuses on building strong foundations in Data Science through practical, hands-on sessions. Participants will gain exposure to essential tools, workflows, and problem-solving techniques used in real-world data projects.",
+        "flow": [
+            "Introduction to Data Science and real-world use cases",
+            "Data preprocessing and Exploratory Data Analysis (EDA)",
+            "Hands-on session using Python (NumPy, Pandas)",
+            "Mini case study and interactive Q&A"
+        ],
+        "side": "right"
+    },
+    {
+        "id": 2,
+        "day": "DAY 2",
+        "date": "March 12, 2026",
+        "dateLabel": "12 MAR",
+        "title": "Hackathon",
+        "theme": "Solving Real-World Problems Using Data",
+        "time": "9:00 AM – 9:00 PM",
+        "duration": "12 hours",
+        "mode": "Offline (Team-based)",
+        "speaker": "Mentors from academia and industry",
+        "short": "Innovation-driven Hackathon",
+        "description": "The hackathon encourages innovation, teamwork, and applied problem-solving. Teams will work on real-world problem statements and develop data-driven solutions within a limited time frame, enhancing collaboration and technical skills.",
+        "flow": [
+            "Problem statement release",
+            "Team formation and ideation",
+            "Data analysis and model development",
+            "Final presentation and judging"
+        ],
+        "side": "left"
+    },
+    {
+        "id": 3,
+        "day": "DAY 3",
+        "date": "March 13, 2026",
+        "dateLabel": "13 MAR",
+        "title": "Technical Talk & Panel Discussion",
+        "theme": "Careers, Research & the Future of Data Science",
+        "time": "11:00 AM – 3:30 PM",
+        "duration": "1 Technical Talk + Panel Discussion",
+        "mode": "Offline",
+        "speaker": "Industry & Academic Experts",
+        "short": "Expert Talk & Panel Discussion",
+        "description": "The final day includes a technical talk followed by a panel discussion featuring experts from academia and industry. The session focuses on career opportunities, research paths, industry expectations, and the future scope of Data Science.",
+        "flow": [
+            "Technical Talk: Building a Career in Data Science",
+            "Panel discussion with industry and academic experts",
+            "Audience interaction and open discussion",
+            "Closing remarks"
+        ],
+        "side": "right"
+    }
+]
